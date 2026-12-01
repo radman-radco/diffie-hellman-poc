@@ -5,7 +5,7 @@ A proof of concept I made of how the Diffie–Hellman key exchange works under t
 
 I used tiny 16-bit primes so I could actually see the math happen. Real TLS uses 2048+ bit primes.
 
----
+--- 
 
 ## Why I made this
 
