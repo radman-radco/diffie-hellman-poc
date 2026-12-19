@@ -164,6 +164,4 @@ to `1` to guarantee the bit length - so for 3 bits, the only candidate is
 
 ---
 
-## License
-
-MIT
+## License => MIT
