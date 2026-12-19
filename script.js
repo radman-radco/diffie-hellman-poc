@@ -1,6 +1,6 @@
 const crypto = require('crypto');
 
-console.log("** Diffie-Hellman key exchange proof of concept **")
+console.log(">> Diffie-Hellman key exchange proof of concept")
 const prime_bit_length = 16
 
 // Generate a n-bit prime and return it as a BigInt
